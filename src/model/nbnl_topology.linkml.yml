@@ -90,6 +90,13 @@ classes:
         identifier: true
         required: true
         multivalued: false
+      description:
+        slot_uri: cim:IdentifiedObject.description
+        range: string
+        required: false
+        multivalued: false
+        description: The description is a free human readable text describing or naming
+          the object. It may be non unique and may not correlate to a naming hierarchy.
       name:
         description: "The name is any free human readable and possibly non unique\
           \ text naming the object.\r\n"
@@ -141,13 +148,6 @@ classes:
       Power system resources can have measurements associated.
     from_schema: https://cim.ucaiug.io/ns#TC57CIM.IEC61970.Base.Core
     is_a: IdentifiedObject
-    attributes:
-      Location:
-        slot_uri: cim:PowerSystemResource.Location
-        range: curie
-        required: false
-        multivalued: false
-        description: Location of this power system resource.
     class_uri: cim:PowerSystemResource
   ContingencyElement:
     description: 'An element of a system event to be studied by contingency analysis,
