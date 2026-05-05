@@ -11,7 +11,7 @@
   xsd: http://www.w3.org/2001/XMLSchema#
   github: https://github.com/
   dcterms: http://purl.org/dc/terms/
-'@id': urn:uuid:2808ccf7-c19c-4b96-aa65-7e21c2425458
+'@id': urn:uuid:6ac256f5-bbdc-44f5-91c1-59dcce851a1c
 'dcterms:title': 'Low Voltage (LV) JSON-LD instance data'
 'dcterms:issued':
   '@value': 2025-12-05T12:34:567Z
