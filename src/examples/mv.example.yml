@@ -22,18 +22,6 @@
 'dcterms:references':
   - '@id': urn:uuid:2d3088c1-2b9a-4cbc-84fa-c0670e0e8ecc
 '@graph':
-  # --- cim:EnergyConsumer ----------------------------------------------------
-  - '@id': urn:uuid:6467bc7b-f81b-4d86-a857-0860991d88e2
-    '@type': cim:EnergyConsumer
-    cim:Equipment.aggregate: true
-    cim:IdentifiedObject.mRID: 6467bc7b-f81b-4d86-a857-0860991d88e2
-    cim:IdentifiedObject.name: '6812AH'
-  - '@id': urn:uuid:72249844-7beb-4ec2-9baa-9fe1273076c8
-    '@type': cim:Terminal
-    cim:Terminal.ConductingEquipment:
-      '@id': urn:uuid:6467bc7b-f81b-4d86-a857-0860991d88e2
-    cim:IdentifiedObject.mRID: 72249844-7beb-4ec2-9baa-9fe1273076c8
-    cim:IdentifiedObject.description: 'EnergyConsumer'
   - '@id': urn:uuid:9aa2116e-fe13-439a-887d-00cf34ff492b
     '@type': cim:TopologicalNode
     cim:TopologicalNode.Terminal:
@@ -41,35 +29,3 @@
       - urn:uuid:72249844-7beb-4ec2-9baa-9fe1273076c8
     cim:IdentifiedObject.mRID: 9aa2116e-fe13-439a-887d-00cf34ff492b
     cim:IdentifiedObject.description: 'EnergyConsumer -> PowerTransformerEnd'
-  # --- cim:ACLineSegment ---------------------------------------------------
-  - '@id': urn:uuid:31fce2ee-3306-43a7-85dc-43ffb7cf7094
-    '@type': cim:ACLineSegment
-    cim:Equipment.aggregate: true
-    cim:IdentifiedObject.mRID: 31fce2ee-3306-43a7-85dc-43ffb7cf7094
-    cim:IdentifiedObject.name: 'Verbinding 01'
-  - '@id': urn:uuid:5b186991-0ebf-489a-b4d8-5bc8cabed30d
-    '@type': cim:Terminal
-    cim:Terminal.ConductingEquipment:
-      '@id': urn:uuid:31fce2ee-3306-43a7-85dc-43ffb7cf7094
-    cim:IdentifiedObject.mRID: 5b186991-0ebf-489a-b4d8-5bc8cabed30d
-    cim:IdentifiedObject.description: 'ACLineSegment'
-  - '@id': urn:uuid:43bbeec9-aec5-449b-860c-79b74fd068bc
-    '@type': cim:Terminal
-    cim:Terminal.ConductingEquipment:
-      '@id': urn:uuid:31fce2ee-3306-43a7-85dc-43ffb7cf7094
-    cim:IdentifiedObject.mRID: 43bbeec9-aec5-449b-860c-79b74fd068bc
-    cim:IdentifiedObject.description: 'ACLineSegment'
-  - '@id': urn:uuid:ab96ca32-d870-4bd3-a584-15ecd7ced430
-    '@type': cim:TopologicalNode
-    cim:TopologicalNode.Terminal:
-      - urn:uuid:4d4b29be-1386-45e1-acc3-b86cfab83c94
-      - urn:uuid:5b186991-0ebf-489a-b4d8-5bc8cabed30d
-    cim:IdentifiedObject.mRID: ab96ca32-d870-4bd3-a584-15ecd7ced430
-    cim:IdentifiedObject.description: 'PowerTransformerEnd -> ACLineSegment'
-  - '@id': urn:uuid:38a3070d-af36-48a0-959c-dbbefbc43c4d
-    '@type': cim:TopologicalNode
-    cim:TopologicalNode.Terminal:
-      - urn:uuid:43bbeec9-aec5-449b-860c-79b74fd068bc
-      - urn:uuid:72249844-7beb-4ec2-9baa-9fe1273076c8
-    cim:IdentifiedObject.mRID: 38a3070d-af36-48a0-959c-dbbefbc43c4d
-    cim:IdentifiedObject.description: 'ACLineSegment -> EnergyConsumer'
