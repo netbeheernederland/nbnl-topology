@@ -82,18 +82,12 @@ legend: "" {
 
 direction: down
 
-ACLineSegment.class: grid
-ContingencyEquipment.class: grid
-EnergyConsumer.class: grid
-Terminal.class: grid
+BusNameMarker.class: grid
 TopologicalNode.class: grid
-Location.class: grid
+Terminal.class: grid
 
-ContingencyEquipment -> ACLineSegment
-Terminal -> ACLineSegment
-Terminal -> EnergyConsumer
-EnergyConsumer -> Location
-TopologicalNode -> Terminal
+BusNameMarker -- TopologicalNode
+TopologicalNode -- Terminal
 ----
 
 This data product requires the use of an _Equipment_ dataset for instantiation
