@@ -45,6 +45,12 @@ classes:
         range: curie
         required: true
         multivalued: true
+      BusNameMarker:
+        slot_uri: cim:TopologicalNode.BusNameMarker
+        range: BusNameMarker
+        required: false
+        multivalued: false
+        description: BusnameMarkers that may refer to a pre defined TopologicalNode.
     class_uri: cim:TopologicalNode
     tree_root: true
   IdentifiedObject:
@@ -89,21 +95,12 @@ classes:
       ring bus station configuration, all BusbarSection terminals in the ring are
       typically associated.   For a breaker and a half scheme, both BusbarSections
       would normally be associated.  For a ring bus, all BusbarSections would normally
-      be associated.  For a "straight" busbar configuration, normally only the main
+      be associated. For a "straight" busbar configuration, normally only the main
       terminal at the BusbarSection would be associated.  '
     attributes:
       Terminal:
         slot_uri: cim:BusNameMarker.Terminal
         range: curie
-        required: true
+        required: false
         multivalued: true
         description: The terminals associated with this bus name marker.
-      TopologicalNode:
-        slot_uri: cim:BusNameMarker.TopologicalNode
-        range: TopologicalNode
-        required: false
-        multivalued: false
-        description: A user defined topological node that was originally defined in
-          a planning model not yet having topology described by ConnectivityNodes.
-          Once ConnectivityNodes has been created they may linked to user defined
-          ToplogicalNdes using BusNameMarkers.
