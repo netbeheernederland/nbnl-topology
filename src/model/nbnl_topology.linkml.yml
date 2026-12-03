@@ -97,10 +97,3 @@ classes:
       would normally be associated.  For a ring bus, all BusbarSections would normally
       be associated. For a "straight" busbar configuration, normally only the main
       terminal at the BusbarSection would be associated.  '
-    attributes:
-      Terminal:
-        slot_uri: cim:BusNameMarker.Terminal
-        range: curie
-        required: false
-        multivalued: true
-        description: The terminals associated with this bus name marker.
