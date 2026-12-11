@@ -3,7 +3,7 @@
 This data product is an implementation of the NBNL Topology Profile.
 
 .Data Product
-[d2,svg,theme=4]
+[d2,svg,theme=4,role=class-diagram]
 ----
 vars: {
   d2-config: {
